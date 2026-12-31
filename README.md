@@ -38,6 +38,11 @@ Submitted 27 December 2026. Fictional release-control policy evidence, with 250/
 Submitted December 2026 through Devpost. An AI-assisted Jira quality-assurance evidence-readiness prototype, with local tests and Forge lint/deployment evidence. No real customer acceptance or award is claimed.
 - Evidence: [Official Devpost project](<https://devpost.com/software/samo-qa-evidence-readiness>) | [Video demonstration](<https://youtu.be/ImiBwNEf-VM>)
 
+### FrontierOR Challenge 2026–2027 — SAMO UNITED practice entry
+
+December 2026 practice-stage submission using AI-assisted optimization and validation workflows. Official practice evaluation passed seven of eight problems, with an aggregate practice score of 0.7585. The remaining large private Hoffman1993 case did not pass. Testing scores are separate from the January 2027 Main competition; no final ranking, prize, customer implementation or official Main-stage result is claimed. Proprietary implementation code is not published.
+- Evidence: [SAMO UNITED case study](<https://samounited.com/case-studies/#frontieror-challenge-2026-2027>) | [Public video demonstration](<https://youtu.be/5mw6mjhJ0nU>) | [Official competition documentation](<https://frontieror-challenge.com/docs>)
+
 ## Continuing professional education
 
 - **NASA ARSET - Fundamentals of Remote Sensing** — Certificate of Completion, NASA Applied Remote Sensing Training (ARSET), December 2026. Covers satellite sensor characteristics, Earth observation data products and visualization in NASA Worldview. [Official NASA course](<https://www.earthdata.nasa.gov/learn/trainings/fundamentals-remote-sensing>). This is a training credential, not NASA employment, a professional license, or proof of advanced operational expertise.
